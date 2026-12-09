@@ -1,0 +1,205 @@
+{
+  "steps": [
+    {
+      "id": "cameras",
+      "order": 1,
+      "title": "Choose your cameras",
+      "icon": "camera",
+      "reviewCategory": "cameras",
+      "nextStepTitle": "Choose your plan",
+      "products": [
+        {
+          "id": "wyze-cam-v4",
+          "name": "Wyze Cam v4",
+          "description": "The clearest Wyze Cam ever made.",
+          "learnMoreUrl": "#",
+          "image": "/products/wyze-cam-v4.png",
+          "badge": "Save 22%",
+          "compareAtPrice": 35.98,
+          "price": 27.98,
+          "defaultVariantId": "white",
+          "reviewCategory": "cameras",
+          "variants": [
+            { "id": "white", "label": "White", "swatchImage": "/products/swatch-cam-v4-white.png", "thumbnailImage": "/products/swatch-cam-v4-white.png", "image": "/products/wyze-cam-v4.png" },
+            { "id": "grey", "label": "Grey", "swatchImage": "/products/swatch-cam-v4-grey.png", "thumbnailImage": "/products/swatch-cam-v4-grey.png", "image": "/products/wyze-cam-v4.png" },
+            { "id": "black", "label": "Black", "swatchImage": "/products/swatch-cam-v4-black.png", "thumbnailImage": "/products/swatch-cam-v4-black.png", "image": "/products/wyze-cam-v4.png" }
+          ]
+        },
+        {
+          "id": "wyze-cam-pan-v3",
+          "name": "Wyze Cam Pan v3",
+          "description": "360° pan and 180° tilt security camera.",
+          "learnMoreUrl": "#",
+          "image": "/products/wyze-cam-pan-v3.png",
+          "badge": "Save 12%",
+          "compareAtPrice": 39.98,
+          "price": 34.98,
+          "defaultVariantId": "white",
+          "reviewCategory": "cameras",
+          "variants": [
+            { "id": "white", "label": "White", "swatchImage": "/products/swatch-pan-white.png", "thumbnailImage": "/products/swatch-pan-white.png", "image": "/products/wyze-cam-pan-v3.png" },
+            { "id": "black", "label": "Black", "swatchImage": "/products/swatch-pan-black.png", "thumbnailImage": "/products/swatch-pan-black.png" }
+          ]
+        },
+        {
+          "id": "wyze-floodlight-v2",
+          "name": "Wyze Cam Floodlight v2",
+          "description": "2K floodlight camera with a 160° wide-angle view for your garage.",
+          "learnMoreUrl": "#",
+          "image": "/products/wyze-floodlight-v2.png",
+          "badge": "Save 22%",
+          "compareAtPrice": 89.98,
+          "price": 69.98,
+          "defaultVariantId": "white",
+          "reviewCategory": "cameras",
+          "variants": [
+            { "id": "white", "label": "White", "swatchImage": "/products/wyze-floodlight-v2.png", "thumbnailImage": "/products/wyze-floodlight-v2.png", "image": "/products/wyze-floodlight-v2.png" },
+            { "id": "black", "label": "Black", "swatchImage": "/products/wyze-floodlight-v2-black.png", "thumbnailImage": "/products/wyze-floodlight-v2-black.png", "image": "/products/wyze-floodlight-v2-black.png" }
+          ]
+        },
+        {
+          "id": "wyze-duo-cam-doorbell",
+          "name": "Wyze Duo Cam Doorbell",
+          "description": "Two cameras. Two views. Double the porch protection.",
+          "learnMoreUrl": "#",
+          "image": "/products/wyze-duo-cam-doorbell.png",
+          "compareAtPrice": 69.98,
+          "price": 69.98,
+          "reviewCategory": "cameras"
+        },
+        {
+          "id": "wyze-battery-cam-pro",
+          "name": "Wyze Battery Cam Pro",
+          "description": "Protect anywhere. See everything in 2.5K HDR. No power outlet or electrician needed.",
+          "learnMoreUrl": "#",
+          "image": "/products/wyze-battery-cam-pro.png",
+          "compareAtPrice": 89.98,
+          "price": 89.98,
+          "defaultVariantId": "white",
+          "reviewCategory": "cameras",
+          "variants": [
+            { "id": "white", "label": "White", "swatchImage": "/products/wyze-battery-cam-pro.png", "thumbnailImage": "/products/wyze-battery-cam-pro.png", "image": "/products/wyze-battery-cam-pro.png" },
+            { "id": "black", "label": "Black", "swatchImage": "/products/wyze-battery-cam-pro-black.png", "thumbnailImage": "/products/wyze-battery-cam-pro-black.png", "image": "/products/wyze-battery-cam-pro-black.png" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "order": 2,
+      "title": "Choose your plan",
+      "icon": "shield",
+      "reviewCategory": "plan",
+      "nextStepTitle": "Choose your sensors",
+      "products": [
+        {
+          "id": "cam-unlimited",
+          "name": "Cam Unlimited",
+          "description": "Unlimited event video history for all your Wyze cams.",
+          "learnMoreUrl": "#",
+          "image": "/products/cam-unlimited.svg",
+          "compareAtPrice": 12.99,
+          "price": 9.99,
+          "priceSuffix": "/mo",
+          "reviewCategory": "plan"
+        },
+        {
+          "id": "cam-plus",
+          "name": "Cam Plus",
+          "description": "AI detections, smart alerts, and 14-day cloud storage.",
+          "learnMoreUrl": "#",
+          "image": "/products/cam-plus.svg",
+          "compareAtPrice": 2.99,
+          "price": 1.99,
+          "priceSuffix": "/mo",
+          "reviewCategory": "plan"
+        }
+      ]
+    },
+    {
+      "id": "sensors",
+      "order": 3,
+      "title": "Choose your sensors",
+      "icon": "sensor",
+      "reviewCategory": "sensors",
+      "nextStepTitle": "Add extra protection",
+      "products": [
+        {
+          "id": "wyze-sense-motion",
+          "name": "Wyze Sense Motion Sensor",
+          "description": "Place anywhere to get instant motion alerts to your phone.",
+          "learnMoreUrl": "#",
+          "image": "/products/wyze-sense-motion.png",
+          "compareAtPrice": 29.99,
+          "price": 29.99,
+          "reviewCategory": "sensors"
+        },
+        {
+          "id": "wyze-sense-contact",
+          "name": "Wyze Sense Entry Sensor",
+          "description": "Know the moment doors and windows open or close.",
+          "learnMoreUrl": "#",
+          "image": "/products/wyze-sense-contact.svg",
+          "compareAtPrice": 19.99,
+          "price": 19.99,
+          "reviewCategory": "sensors"
+        },
+        {
+          "id": "wyze-sense-hub",
+          "name": "Wyze Sense Hub (Required)",
+          "description": "Connects all Sense sensors and powers your smart home.",
+          "learnMoreUrl": "#",
+          "image": "/products/wyze-sense-hub.png",
+          "compareAtPrice": 29.92,
+          "price": 0,
+          "isFree": true,
+          "required": true,
+          "reviewCategory": "sensors"
+        }
+      ]
+    },
+    {
+      "id": "protection",
+      "order": 4,
+      "title": "Add extra protection",
+      "icon": "grid",
+      "reviewCategory": "accessories",
+      "nextStepTitle": "Review your system",
+      "products": [
+        {
+          "id": "wyze-microsd-256",
+          "name": "Wyze MicroSD Card (256GB)",
+          "description": "Local recording backup for your Wyze cams.",
+          "learnMoreUrl": "#",
+          "image": "/products/wyze-microsd.png",
+          "compareAtPrice": 20.98,
+          "price": 20.98,
+          "reviewCategory": "accessories"
+        },
+        {
+          "id": "wyze-outdoor-mount",
+          "name": "Wyze Outdoor Mount",
+          "description": "Weather-resistant mount for flexible outdoor placement.",
+          "learnMoreUrl": "#",
+          "image": "/products/wyze-outdoor-mount.svg",
+          "compareAtPrice": 12.99,
+          "price": 9.99,
+          "reviewCategory": "accessories"
+        }
+      ]
+    }
+  ],
+  "shipping": {
+    "id": "fast-shipping",
+    "label": "Fast Shipping",
+    "icon": "truck",
+    "compareAtPrice": 5.99,
+    "price": 0,
+    "isFree": true
+  },
+  "financingLabel": "as low as $19.19/mo",
+  "guaranteeTitle": "100% Wyze satisfaction guarantee",
+  "guaranteeSubtitle": "Try worry-free for 30 days.",
+  "returnsTitle": "30-day hassle-free returns",
+  "returnsBody": "If you're not totally in love with the product, we will refund you 100%."
+}

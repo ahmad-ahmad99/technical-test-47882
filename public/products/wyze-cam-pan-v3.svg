@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" aria-label="wyze-cam-pan-v3">
+  <rect width="120" height="120" rx="20" fill="#DDD3FF"/>
+  <circle cx="60" cy="52" r="28" fill="#4F2FD6" opacity="0.9"/>
+  <rect x="38" y="78" width="44" height="18" rx="9" fill="#4F2FD6" opacity="0.35"/>
+</svg>
