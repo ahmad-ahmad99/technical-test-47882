@@ -24,7 +24,7 @@ export default function App() {
   const hasHydrated = useBuilderPersistHydration()
 
   if (!hasHydrated) {
-    return <LoadingShell label="Loading saved configuration" />
+    return <LoadingShell label="Loading builder" />
   }
 
   return (

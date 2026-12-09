@@ -31,7 +31,7 @@ Default dev URL: `http://localhost:5173`
 | Stepper sync builder ↔ review | Shared `useBuilderStore.quantities` |
 | “N selected” per step | `countSelectedProductsInStep` in `useBuilderStepPanel` |
 | Live totals / savings | `computeCartTotals` in `useReviewPanel` |
-| Save / restore configuration | Zustand `persist` → `localStorage` (`wyze-security-system-config`; corrupt JSON is cleared on load) |
+| Save / restore configuration | In-memory cart until **Save my system for later** writes `localStorage` (`wyze-security-system-config`); reload restores only that snapshot |
 | Desktop fidelity + responsive tablet/phone | Theme tokens in `src/theme/palette.ts`, viewport hooks |
 | Checkout placeholder | `CheckoutDialog` |
 
@@ -41,7 +41,7 @@ Default dev URL: `http://localhost:5173`
 src/
   components/     # Presentational UI (MUI + layout)
   hooks/          # View logic: store wiring, derived state, handlers
-  store/          # Zustand + persist
+  store/          # Zustand cart state + explicit save helper
   data/           # catalog.json, seed quantities, types
   theme/          # Single source for colors/spacing (no raw hex in components)
   utils/          # Pure helpers (pricing, catalog, line-item keys)
@@ -63,7 +63,7 @@ Product and swatch images live under `public/products/` and `public/swatches/` w
 - **Gilroy / TT Norms** via `public/fonts/` and `theme/fonts.css` for brand typography.
 - **Accordion step icons** use committed PNG sprites in `public/icons/accordion-raster/` (source SVGs in `public/icons/*.svg`).
 - **Placeholder checkout** only—no backend.
-- Seeded cart matches the design’s initial review state (sensors, accessory, plan pre-filled where applicable).
+- Empty cart on first visit. Cart changes are **not** auto-saved on refresh—only **Save my system for later** persists; the next page load restores that snapshot.
 
 ## Tests & lint
 

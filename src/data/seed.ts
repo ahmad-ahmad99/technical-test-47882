@@ -5,14 +5,8 @@ export const catalog = catalogJson as Catalog
 
 export const DEFAULT_EXPANDED_STEP_ID = 'cameras'
 
-export const SEED_QUANTITIES: QuantityMap = {
-  'wyze-cam-v4::white': 1,
-  'wyze-cam-pan-v3::white': 2,
-  'cam-unlimited': 1,
-  'wyze-sense-motion': 2,
-  'wyze-sense-hub': 1,
-  'wyze-microsd-256': 2,
-}
+/** Initial cart when there is no saved `localStorage` config (empty on first visit). */
+export const SEED_QUANTITIES: QuantityMap = {}
 
 export const SEED_ACTIVE_VARIANTS: Record<string, string> = {
   'wyze-cam-v4': 'white',

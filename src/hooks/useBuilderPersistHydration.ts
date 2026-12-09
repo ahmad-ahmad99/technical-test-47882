@@ -1,29 +1,15 @@
-import { useEffect } from 'react'
+import { useEffect, useState } from 'react'
 import { useBuilderStore } from '@/store/useBuilderStore'
 
-const HYDRATION_FALLBACK_MS = 250
-
-/** Ensures persisted Zustand state finishes loading before rendering the builder. */
+/** Loads an explicit "save for later" snapshot once; in-session cart is not auto-persisted. */
 export function useBuilderPersistHydration(): boolean {
-  const hasHydrated = useBuilderStore((s) => s.hasHydrated)
-  const setHydrated = useBuilderStore((s) => s.setHydrated)
+  const [ready, setReady] = useState(false)
+  const applySavedConfiguration = useBuilderStore((s) => s.applySavedConfiguration)
 
   useEffect(() => {
-    const markHydrated = () => setHydrated(true)
+    applySavedConfiguration()
+    setReady(true)
+  }, [applySavedConfiguration])
 
-    if (useBuilderStore.persist.hasHydrated()) {
-      markHydrated()
-      return
-    }
-
-    const unsub = useBuilderStore.persist.onFinishHydration(markHydrated)
-    const timeoutId = window.setTimeout(markHydrated, HYDRATION_FALLBACK_MS)
-
-    return () => {
-      window.clearTimeout(timeoutId)
-      unsub()
-    }
-  }, [setHydrated])
-
-  return hasHydrated
+  return ready
 }
